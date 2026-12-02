@@ -1354,3 +1354,7 @@
 {"ts": "2026-12-01T23:43:07Z", "dest": "Egipt", "view": "all", "active": 0, "minPrice": null}
 {"ts": "2026-12-01T23:43:07Z", "dest": "Turcja", "view": "waw", "active": 0, "minPrice": null}
 {"ts": "2026-12-01T23:43:07Z", "dest": "Turcja", "view": "all", "active": 0, "minPrice": null}
+{"ts": "2026-12-02T15:31:48Z", "dest": "Egipt", "view": "waw", "active": 0, "minPrice": null}
+{"ts": "2026-12-02T15:31:48Z", "dest": "Egipt", "view": "all", "active": 0, "minPrice": null}
+{"ts": "2026-12-02T15:31:48Z", "dest": "Turcja", "view": "waw", "active": 0, "minPrice": null}
+{"ts": "2026-12-02T15:31:48Z", "dest": "Turcja", "view": "all", "active": 0, "minPrice": null}
